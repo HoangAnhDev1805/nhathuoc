@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#1a56db"/>
+  <path d="M32 12c-1.5 0-2.7 1.2-2.7 2.7v7.6h-7.6c-1.5 0-2.7 1.2-2.7 2.7s1.2 2.7 2.7 2.7h7.6v7.6c0 1.5 1.2 2.7 2.7 2.7s2.7-1.2 2.7-2.7v-7.6h7.6c1.5 0 2.7-1.2 2.7-2.7s-1.2-2.7-2.7-2.7h-7.6v-7.6c0-1.5-1.2-2.7-2.7-2.7z" fill="white"/>
+  <path d="M18 42h28a3 3 0 013 3v5a3 3 0 01-3 3H18a3 3 0 01-3-3v-5a3 3 0 013-3z" fill="white" opacity="0.9"/>
+  <text x="32" y="51" text-anchor="middle" fill="#1a56db" font-size="8" font-weight="bold" font-family="Arial">NHÀ THUỐC</text>
+</svg>

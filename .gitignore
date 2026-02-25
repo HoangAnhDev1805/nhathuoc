@@ -1,0 +1,32 @@
+# Dependencies
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Build output
+backend/erp-server
+backend/hoanganh-server
+*.exe
+
+# Environment
+.env
+.env.local
+.env.production
+frontend/.env.local
+backend/.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temp
+tmp/
+temp/
